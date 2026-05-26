@@ -1,0 +1,41 @@
+{
+  "name": "biological-age-calculator",
+  "version": "0.1.0",
+  "description": "Portable AI skill (Claude Code / Codex CLI) that estimates biological age from 18 self-reported lifestyle inputs, grounded in 14 peer-reviewed cohort studies.",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/scoring.js",
+  "exports": {
+    ".": "./lib/scoring.js",
+    "./scoring": "./lib/scoring.js",
+    "./ntnu-fitness": "./lib/ntnu-fitness.js",
+    "./vo2max-norms": "./lib/vo2max-norms.js",
+    "./references": "./lib/references.js"
+  },
+  "files": [
+    "SKILL.md",
+    "lib",
+    "references",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node lib/scoring.test.mjs"
+  },
+  "keywords": [
+    "biological-age",
+    "healthspan",
+    "longevity",
+    "claude-skill",
+    "claude-code",
+    "codex-skill",
+    "ai-skill",
+    "vo2max",
+    "phenoage",
+    "grimage"
+  ],
+  "engines": {
+    "node": ">=16"
+  }
+}
