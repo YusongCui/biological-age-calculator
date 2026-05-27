@@ -4,6 +4,12 @@ A portable AI skill that estimates a user's **biological age** from 18 self-repo
 
 Works with **[Claude Code](https://docs.claude.com/en/docs/claude-code)** and **[Codex CLI](https://github.com/openai/codex)** as a drop-in skill. Also usable as a plain JavaScript module from any Node.js / browser environment.
 
+**Related:**
+- 🧮 **Try the live web calculator (free, no signup):** [dorsi.ai/biological-age-calculator](https://dorsi.ai/biological-age-calculator)
+- 📖 **How biological age is actually calculated** — the science deep-dive: [dorsi.ai/blog/how-biological-age-is-calculated](https://dorsi.ai/blog/how-biological-age-is-calculated)
+- 📣 **Why we built this** — the launch post: [dorsi.ai/blog/free-biological-age-calculator](https://dorsi.ai/blog/free-biological-age-calculator)
+- 🏠 **Dorsi** — adaptive Apple Watch training companion: [dorsi.ai](https://dorsi.ai)
+
 > Educational estimate, not medical advice.
 
 ---
@@ -150,7 +156,9 @@ If you're adding a new dimension or input, consider whether the input is somethi
 
 ## Credits
 
-Algorithm extracted from the [Dorsi](https://dorsi.ai) free biological age calculator. The scoring tables are an opinionated synthesis of the cited literature, not a direct port of any single published clock.
+Algorithm extracted from the [Dorsi free biological age calculator](https://dorsi.ai/biological-age-calculator). The scoring tables are an opinionated synthesis of the cited literature, not a direct port of any single published clock. See the [research deep-dive](https://dorsi.ai/blog/how-biological-age-is-calculated) for how this fits into the broader biological-age field (Horvath, PhenoAge, GrimAge, DunedinPACE, and the consumer products built on top of them) and the [launch post](https://dorsi.ai/blog/free-biological-age-calculator) for our design choices.
+
+Dorsi itself is an adaptive Apple Watch training companion that uses some of the same physiology signals (HRV, sleep, resting HR, VO₂max) to decide *today's* workout — see [dorsi.ai](https://dorsi.ai).
 
 ## License
 
